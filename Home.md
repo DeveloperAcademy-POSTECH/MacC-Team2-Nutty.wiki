@@ -18,3 +18,5 @@
 [NavigationStack을 이용한 뷰 전환 관리](https://github.com/DeveloperAcademy-POSTECH/MacC-Team2-Nutty/issues/51)
 
 [키보드가 버튼과 함께 나타나는 방법](https://velog.io/@mun9769/%ED%82%A4%EB%B3%B4%EB%93%9C%EC%97%90-%EB%B2%84%ED%8A%BC%EC%9D%B4-%EB%B6%99%EC%A7%80-%EC%95%8A%EB%8A%94-%EC%9D%B4%EC%8A%88-swiftui)
+
+[EnvironmentObject의 추상화 시도](https://velog.io/@mun9769/EnvironmentObject%EC%9D%98-%EC%B6%94%EC%83%81%ED%99%94-%EC%8B%9C%EB%8F%84)
