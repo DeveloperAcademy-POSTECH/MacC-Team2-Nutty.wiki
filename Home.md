@@ -1,7 +1,7 @@
 
 ## TestFlight에서 만날 수 있어요
-<details close>
-<summary> <span style="color: red;">다운로드</span>하러 가기 </summary>
+<!-- <details close>
+<summary> <span style="color: red;">다운로드</span>하러 가기 </summary> -->
 
 <img src="https://github.com/DeveloperAcademy-POSTECH/MacC-Team2-Nutty/assets/59304977/d3ff02bf-639d-4ca2-8a14-c7c9f79445b8" width=600>
 
